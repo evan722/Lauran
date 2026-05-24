@@ -1,0 +1,7 @@
+# API secrets — copy from Lauran/Secrets.example.plist
+Lauran/Secrets.plist
+
+# Xcode
+DerivedData/
+*.xcuserstate
+xcuserdata/
